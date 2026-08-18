@@ -6,6 +6,12 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-Marketplace-6C5CE7)
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=wtv23ZZHZiA">
+    <img src="assets/promo-poster.jpg" alt="Watch the marketplace tour" width="720">
+  </a>
+</p>
+
 These are the tools I actually use, pulled from my videos and my daily work. Each one started as a fix for something that kept going wrong — AI-flavoured prose, half-thought-through builds, a skills folder quietly drifting out of sync. They install in one line and, because Claude Code skills trigger on their own, most of them start working without you asking.
 
 Nothing here is a demo. Every plugin earns its place by saving me time or catching a mistake I'd otherwise ship.
