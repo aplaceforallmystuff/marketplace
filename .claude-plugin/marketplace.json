@@ -220,25 +220,6 @@
       "strict": true
     },
     {
-      "name": "osint-profile",
-      "displayName": "OSINT Profile",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/aplaceforallmystuff/osint-profile.git"
-      },
-      "description": "Structured OSINT identity verification for inbound people, companies, and agents: WHOIS, web footprint, rendered-site capture, claims-vs-reality verdict.",
-      "version": "1.0.0",
-      "category": "Security",
-      "keywords": [
-        "osint",
-        "security",
-        "verification",
-        "identity",
-        "anti-fraud"
-      ],
-      "strict": true
-    },
-    {
       "name": "claude-art-skill",
       "displayName": "Art",
       "source": {
