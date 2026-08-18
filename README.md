@@ -1,8 +1,8 @@
 # Jim Christian — Claude Code Marketplace
 
-*Thirteen Claude Code plugins — skills, agents, and commands — for writing well, thinking before you build, and keeping your setup honest.*
+*Twelve Claude Code plugins — skills, agents, and commands — for writing well, thinking before you build, and keeping your setup honest.*
 
-![Plugins](https://img.shields.io/badge/plugins-13-1B9AAA)
+![Plugins](https://img.shields.io/badge/plugins-12-1B9AAA)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-Marketplace-6C5CE7)
 
@@ -93,7 +93,6 @@ Keep your Claude Code setup coherent as it grows.
 
 | Plugin | What it does |
 |---|---|
-| [Art](https://github.com/aplaceforallmystuff/claude-art-skill) | A visual-content system for Claude Code: 16 workflows, aesthetic routing, and brand customization. |
 | [Daily Patterns Pack](https://github.com/aplaceforallmystuff/daily-patterns-pack) | Log Claude Code sessions to your Obsidian daily notes, then analyze the logs to find what's worth automating. |
 
 ## How they compose

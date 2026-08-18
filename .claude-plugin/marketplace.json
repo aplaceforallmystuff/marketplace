@@ -220,25 +220,6 @@
       "strict": true
     },
     {
-      "name": "claude-art-skill",
-      "displayName": "Art",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/aplaceforallmystuff/claude-art-skill.git"
-      },
-      "description": "A visual-content system for Claude Code: 16 workflows, aesthetic routing, brand customization.",
-      "version": "1.0.0",
-      "category": "Design",
-      "keywords": [
-        "design",
-        "visual",
-        "images",
-        "aesthetic",
-        "branding"
-      ],
-      "strict": true
-    },
-    {
       "name": "wisdom-pack",
       "displayName": "Wisdom Pack",
       "source": {
