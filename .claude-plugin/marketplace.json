@@ -1,0 +1,9 @@
+{
+  "name": "jim-christian",
+  "owner": { "name": "Jim Christian", "email": "hello@jimchristian.net" },
+  "metadata": {
+    "description": "Jim Christian's Claude Code skills, agents, and commands",
+    "version": "1.0.0"
+  },
+  "plugins": []
+}
