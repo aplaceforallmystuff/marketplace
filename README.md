@@ -53,8 +53,8 @@ In Claude Code, register the marketplace once:
 Then install any plugin by name:
 
 ```bash
-/plugin install the-antislop@jim-christian
-/plugin install claude-think-first@jim-christian
+/plugin install the-antislop@aplaceforallmystuff
+/plugin install claude-think-first@aplaceforallmystuff
 ```
 
 Browse the full list below, or run `/plugin` to explore the marketplace inside Claude Code.
