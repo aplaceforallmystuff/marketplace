@@ -4,6 +4,7 @@
     "name": "Jim Christian",
     "email": "hello@jimchristian.net"
   },
+  "description": "Claude Code skills, agents, and commands by Jim Christian \u2014 writing craft, decision-making, security, and system hygiene. Battle-tested, human-in-the-loop, no slop.",
   "metadata": {
     "description": "Jim Christian's Claude Code skills, agents, and commands",
     "version": "1.0.0"
@@ -11,142 +12,268 @@
   "plugins": [
     {
       "name": "claude-agent-borg",
+      "displayName": "Agent Borg",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/claude-agent-borg.git"
       },
       "description": "Analyze external Claude Code setups and assimilate the best, most relevant features into your own. Human-in-the-loop, no blind copying.",
       "version": "1.0.0",
+      "category": "Meta",
+      "keywords": [
+        "assimilation",
+        "claude-config",
+        "agent",
+        "integration",
+        "meta"
+      ],
       "strict": true
     },
     {
       "name": "claude-lessons-learned",
+      "displayName": "Lessons Learned",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/claude-lessons-learned.git"
       },
       "description": "Structured retrospective analysis that turns incidents into fixes: a 7-phase review with 5-Whys that implements the fix, not just notes it.",
       "version": "1.0.0",
+      "category": "Meta",
+      "keywords": [
+        "retrospective",
+        "incident",
+        "post-mortem",
+        "5-whys",
+        "learning"
+      ],
       "strict": true
     },
     {
       "name": "daily-patterns-pack",
+      "displayName": "Daily Patterns Pack",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/daily-patterns-pack.git"
       },
       "description": "Log Claude Code sessions to Obsidian daily notes, analyze patterns, and build automations. A feedback loop that learns how you work.",
       "version": "1.0.0",
+      "category": "Productivity",
+      "keywords": [
+        "obsidian",
+        "daily-notes",
+        "productivity",
+        "patterns",
+        "automation"
+      ],
       "strict": true
     },
     {
       "name": "the-antislop",
+      "displayName": "The Antislop",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/the-antislop.git"
       },
       "description": "Detect and fix AI-generated writing patterns. 35+ patterns, tiered scoring, editor mode.",
       "version": "1.0.0",
+      "category": "Writing",
+      "keywords": [
+        "writing",
+        "ai-slop",
+        "editing",
+        "humanize",
+        "detection"
+      ],
       "strict": true
     },
     {
       "name": "claude-think-first",
+      "displayName": "Think First",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/claude-think-first.git"
       },
       "description": "Enforce mental-model application before implementing a significant decision.",
       "version": "1.0.0",
+      "category": "Decision-making",
+      "keywords": [
+        "mental-models",
+        "decision-making",
+        "strategy",
+        "trade-offs",
+        "thinking"
+      ],
       "strict": true
     },
     {
       "name": "claude-voice-analyzer",
+      "displayName": "Voice Analyzer",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/claude-voice-analyzer.git"
       },
       "description": "Create portable voice profiles from writing samples.",
       "version": "1.0.0",
+      "category": "Writing",
+      "keywords": [
+        "writing",
+        "voice",
+        "style-guide",
+        "profile",
+        "onboarding"
+      ],
       "strict": true
     },
     {
       "name": "claude-voice-editor",
+      "displayName": "Voice Editor",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/claude-voice-editor.git"
       },
       "description": "Edit AI-generated content to match your voice profile.",
       "version": "1.0.0",
+      "category": "Writing",
+      "keywords": [
+        "writing",
+        "voice",
+        "editing",
+        "humanize",
+        "style"
+      ],
       "strict": true
     },
     {
       "name": "claude-draft-reviewer",
+      "displayName": "Draft Reviewer",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/claude-draft-reviewer.git"
       },
       "description": "Review and fix drafts for AI slop, writing craft, and voice consistency.",
       "version": "1.0.0",
+      "category": "Writing",
+      "keywords": [
+        "writing",
+        "editing",
+        "ai-slop",
+        "voice",
+        "review"
+      ],
       "strict": true
     },
     {
       "name": "claude-creation-guard",
+      "displayName": "Creation Guard",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/claude-creation-guard.git"
       },
       "description": "Prevent duplicate artifacts by analyzing existing skills, agents, and commands before creating a new one.",
       "version": "1.0.0",
+      "category": "Meta",
+      "keywords": [
+        "skills",
+        "agents",
+        "governance",
+        "anti-duplication",
+        "meta"
+      ],
       "strict": true
     },
     {
       "name": "claude-ecosystem-health",
+      "displayName": "Ecosystem Health",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/claude-ecosystem-health.git"
       },
       "description": "Detect drift between Claude Code skills, agents, MCP servers, and CLI tools. 7 severity-scored diagnostic checks.",
       "version": "1.0.0",
+      "category": "Meta",
+      "keywords": [
+        "diagnostics",
+        "drift",
+        "maintenance",
+        "health-check",
+        "meta"
+      ],
       "strict": true
     },
     {
       "name": "claude-rfu-audit",
+      "displayName": "RFU Audit",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/claude-rfu-audit.git"
       },
       "description": "An 11-gate utility gauntlet that validates a project's value before you invest effort.",
       "version": "1.0.0",
+      "category": "Decision-making",
+      "keywords": [
+        "validation",
+        "project-utility",
+        "decision",
+        "prioritization",
+        "gauntlet"
+      ],
       "strict": true
     },
     {
       "name": "osint-profile",
+      "displayName": "OSINT Profile",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/osint-profile.git"
       },
       "description": "Structured OSINT identity verification for inbound people, companies, and agents: WHOIS, web footprint, rendered-site capture, claims-vs-reality verdict.",
       "version": "1.0.0",
+      "category": "Security",
+      "keywords": [
+        "osint",
+        "security",
+        "verification",
+        "identity",
+        "anti-fraud"
+      ],
       "strict": true
     },
     {
       "name": "claude-art-skill",
+      "displayName": "Art",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/claude-art-skill.git"
       },
       "description": "A visual-content system for Claude Code: 16 workflows, aesthetic routing, brand customization.",
       "version": "1.0.0",
+      "category": "Design",
+      "keywords": [
+        "design",
+        "visual",
+        "images",
+        "aesthetic",
+        "branding"
+      ],
       "strict": true
     },
     {
       "name": "wisdom-pack",
+      "displayName": "Wisdom Pack",
       "source": {
         "source": "url",
         "url": "https://github.com/aplaceforallmystuff/wisdom-pack.git"
       },
       "description": "Philosophy-grounded thinking as slash commands: Stoic, Cognitive, Mindfulness, and Strategic wisdom.",
       "version": "1.0.0",
+      "category": "Thinking",
+      "keywords": [
+        "stoicism",
+        "mental-models",
+        "reflection",
+        "commands",
+        "philosophy"
+      ],
       "strict": true
     }
   ]
