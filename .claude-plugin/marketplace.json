@@ -1,9 +1,153 @@
 {
   "name": "jim-christian",
-  "owner": { "name": "Jim Christian", "email": "hello@jimchristian.net" },
+  "owner": {
+    "name": "Jim Christian",
+    "email": "hello@jimchristian.net"
+  },
   "metadata": {
     "description": "Jim Christian's Claude Code skills, agents, and commands",
     "version": "1.0.0"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "claude-agent-borg",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/claude-agent-borg.git"
+      },
+      "description": "Analyze external Claude Code setups and assimilate the best, most relevant features into your own. Human-in-the-loop, no blind copying.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "claude-lessons-learned",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/claude-lessons-learned.git"
+      },
+      "description": "Structured retrospective analysis that turns incidents into fixes: a 7-phase review with 5-Whys that implements the fix, not just notes it.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "daily-patterns-pack",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/daily-patterns-pack.git"
+      },
+      "description": "Log Claude Code sessions to Obsidian daily notes, analyze patterns, and build automations. A feedback loop that learns how you work.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "the-antislop",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/the-antislop.git"
+      },
+      "description": "Detect and fix AI-generated writing patterns. 35+ patterns, tiered scoring, editor mode.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "claude-think-first",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/claude-think-first.git"
+      },
+      "description": "Enforce mental-model application before implementing a significant decision.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "claude-voice-analyzer",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/claude-voice-analyzer.git"
+      },
+      "description": "Create portable voice profiles from writing samples.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "claude-voice-editor",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/claude-voice-editor.git"
+      },
+      "description": "Edit AI-generated content to match your voice profile.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "claude-draft-reviewer",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/claude-draft-reviewer.git"
+      },
+      "description": "Review and fix drafts for AI slop, writing craft, and voice consistency.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "claude-creation-guard",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/claude-creation-guard.git"
+      },
+      "description": "Prevent duplicate artifacts by analyzing existing skills, agents, and commands before creating a new one.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "claude-ecosystem-health",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/claude-ecosystem-health.git"
+      },
+      "description": "Detect drift between Claude Code skills, agents, MCP servers, and CLI tools. 7 severity-scored diagnostic checks.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "claude-rfu-audit",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/claude-rfu-audit.git"
+      },
+      "description": "An 11-gate utility gauntlet that validates a project's value before you invest effort.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "osint-profile",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/osint-profile.git"
+      },
+      "description": "Structured OSINT identity verification for inbound people, companies, and agents: WHOIS, web footprint, rendered-site capture, claims-vs-reality verdict.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "claude-art-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/claude-art-skill.git"
+      },
+      "description": "A visual-content system for Claude Code: 16 workflows, aesthetic routing, brand customization.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "wisdom-pack",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aplaceforallmystuff/wisdom-pack.git"
+      },
+      "description": "Philosophy-grounded thinking as slash commands: Stoic, Cognitive, Mindfulness, and Strategic wisdom.",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
 }
